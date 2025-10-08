@@ -8,7 +8,7 @@ export function Header() {
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
         <Link href="/" className="flex items-center gap-2">
           <Image src="/guardian-wallet-logo.png" alt="Guardian Wallet" width={32} height={32} className="rounded-lg" />
-          <span className="text-lg font-semibold">Guardian Wallet</span>
+          <span className="text-lg font-semibold hidden md:inline">Guardian Wallet</span>
         </Link>
 
         <nav className="hidden items-center gap-8 md:flex">
